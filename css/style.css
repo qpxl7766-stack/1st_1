@@ -1,0 +1,631 @@
+@charset "UTF-8";
+@font-face {
+    font-family: 'BookkMyungjo-Bd';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/BookkMyungjo-Bd.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+}
+
+.clearfix::after,
+.clearfix::before {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+#header {
+    width: 100%;
+    height: 200px;
+    background-color: black;
+}
+
+#banner {
+    width: 100%;
+    height: 1000px;
+    background-color: black;
+}
+
+#contents1 {
+    width: 100%;
+    height: 650px;
+    background-color: black;
+}
+
+#logomove {
+    width: 100%;
+    height: 60px;
+    background-color: black;
+}
+
+#contents2 {
+    width: 100%;
+    height: 650px;
+    background-color: black;
+}
+
+#contents3 {
+    width: 100%;
+    height: 650px;
+    background-color: black;
+}
+#contents4{
+    width: 100%;
+    height: 650px;
+    background-color: black;
+}
+
+#footer {
+    width: 100%;
+    height: 200px;
+    background-color: black;
+}
+
+.container {
+    width: 1920px;
+    margin: 0 auto;
+    height: inherit;
+}
+
+.header {}
+
+.header div {
+    width: 290px;
+    height: 40px;
+    position: relative;
+    float: left;
+    margin: 40px 0 0 60px;
+}
+
+.header input {
+    padding-left: 40px;
+    outline: none;
+    border: none;
+    margin-top: 3px;
+}
+.header .input_text{
+    height: 40px;
+    background-color: transparent;
+    border-bottom: 1px solid #e5c06f;
+    color: white;
+}
+
+.header .button {
+    width: 40px;
+    height: 100%;
+    border: none;
+    color: white;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    background-image: url(../images/searching.png);
+    background-color: transparent;
+    border-bottom: 1px solid black;
+}
+.header .logo{
+    float: left;
+    width: 1340px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    padding-right: 150px;
+
+}
+.header .logo a{}
+.header .logo a img{}
+
+.header .header_menu{
+    float:left;
+    margin: 95px 0 0 30px;
+}
+.header .header_menu a{
+    float: left; 
+}
+.header .header_menu a img{
+    margin-right: 20px;
+    width: 30px;
+}
+
+
+.banner {
+    padding: 50px;
+    position: relative;
+    overflow: ;
+}
+.banner .tab_menu{
+    position: relative;
+}
+.banner .tab_menu .tab_btn{
+    float: right;
+    position: absolute;
+    top: 70px;
+    right: 200px;
+}
+.banner .tab_menu .tab_btn ul{}
+.banner .tab_menu .tab_btn ul li{
+    width: 125px;
+    height: 56px;
+    background-color: #907945;
+    float: left;
+    text-align: center;
+    line-height: 56px;
+    margin-right: 15px;
+}
+.banner .tab_menu .tab_btn ul li.active a{
+    color: white;
+    transition: all 0.3s;
+}
+.banner .tab_menu .tab_btn ul li a{
+    color: black;
+    font-size: 36px;
+    font-family: 'BookkMyungjo-Bd';
+}
+
+.banner .tab_menu .tab_cont{
+    float: left;
+}
+.banner .tab_menu .tab_cont ul{}
+.banner .tab_menu .tab_cont ul li{}
+.banner .tab_menu .tab_cont ul li img{}
+
+.banner article{
+    float: right;
+    width: 660px;
+    height: 718px;
+}
+.banner article ul{}
+.banner article ul li{}
+.banner article ul li a{
+    font-size: 55px;
+    font-family: 'BookkMyungjo-Bd';
+    position: absolute;
+    top: 250px;
+    right: -1500px;
+    line-height: 1.5;
+    background: linear-gradient(90deg, #cca552, #ffedc5);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+.banner article{
+    position: absolute;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 500px;
+}
+.banner article.circle{
+    position: absolute;
+    top: 780px;
+    right: -200px;
+    z-index: 100;
+    animation: circle 10s linear infinite;
+    transform-origin: center center;
+}
+@keyframes circle{
+    0%{transform: rotate(0deg);}
+    100%{transform: rotate(360deg);}
+}
+.banner article.circle img{
+    width: 500px;
+}
+.contents1{
+    padding: 50px;
+    position: relative;
+}
+.contents1 div.slick{
+
+}
+.contents1 div.slick div{
+    position: relative;
+}
+.contents1 div.slick div img{
+    width: 300px;
+    height: 500px;
+    border-radius: 5%;
+}
+.contents1 div.slick div #box{
+    width: 200px;
+    height: 250px;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 200px;
+    left: 0px;
+    z-index: 1000;
+
+    background-image: url(../images/con1_talk.png);
+    display: none;
+}
+
+.contents1 div.slick div button{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 460px;
+    left: 87px;
+    background-color: black;
+    cursor: pointer;
+}
+.slick-prev{
+    width: 45px;
+    height: 40px;
+    background-image: url(../images/con1_left.png);
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    text-indent: -99999px;
+    position: absolute;
+    top: 260px;
+    left: -70px;
+}
+.slick-next{
+    width: 45px;
+    height: 40px;
+    background-image: url(../images/con1_right.png);
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    text-indent: -99999px;
+    position: absolute;
+    top: 260px;
+    right: -30px;
+}
+
+.logomove {
+    display: flex;
+    width: 100%;
+    height: 60px;
+    overflow: hidden;
+}
+.logomove ul{
+    display: flex;
+    position: relative;
+    left: -100%;
+}
+.logomove ul li{    
+    /* height: 60px; */
+}
+.logomove ul li a{}
+.logomove ul li a img{
+    position: relative;
+    animation: text 3s linear infinite;
+}
+@keyframes text{
+    0%{
+        left: 0%;
+    }
+    10%{
+        opacity: 1;
+    }
+    80%{
+        opacity: 1;
+        }
+    100%{
+        left: 90%;
+    }
+}
+
+.contents2 {
+    padding: 50px;
+}
+.contents2 > ul{
+    float: left;
+    margin-left: 100px;
+}
+.contents2 ul div{}
+.contents2 ul div.aaa{
+    float: left;
+    position: relative;
+}
+.contents2 ul div.aaa li::after{
+    content: "";
+    width: 1px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 70px;
+    left: 180px;
+}
+.contents2 ul div.aaa li:nth-of-type(2)::after{
+    content: "";
+    width: 1px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    left: 180px;
+    top: 210px;
+}
+.contents2 ul div.aaa li:nth-of-type(3)::after{
+    content: "";
+    width: 1px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    left: 180px;
+    top: 350px;
+}
+.contents2 ul div.aaa li::before{
+    content: "";
+    width: 90px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 170px;
+    left: 60px;
+}
+.contents2 ul div.aaa li:nth-of-type(2):before{
+    content: "";
+    width: 90px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 320px;
+    left: 60px;
+}
+.contents2 ul div.bbb{
+    float: left;
+    position: relative;
+}
+.contents2 ul div.bbb li::after{
+    content: "";
+    width: 1px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    top: 70px;
+    left: 180px;
+}
+.contents2 ul div.bbb li:nth-of-type(2)::after{
+    content: "";
+    width: 1px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    left: 180px;
+    top: 210px;
+}
+.contents2 ul div.bbb li:nth-of-type(3)::after{
+    content: "";
+    width: 1px;
+    height: 80px;
+    background-color: white;
+    position: absolute;
+    left: 180px;
+    top: 350px;
+}
+.contents2 ul div.bbb li::before{
+    content: "";
+    width: 90px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 170px;
+    left: 60px;
+}
+.contents2 ul div.bbb li:nth-of-type(2):before{
+    content: "";
+    width: 90px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 320px;
+    left: 60px;
+}
+.contents2 ul div.ccc{
+    float: left;
+    position: relative;
+}
+.contents2 ul  div li{
+    margin: 70px;
+}
+.contents2 ul  div li a{
+    color: white;
+    font-size: 58px;
+    font-family: 'BookkMyungjo-Bd';
+}
+.contents2 ul div.ccc li::before{
+    content: "";
+    width: 90px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 170px;
+    left: 50px;
+}
+.contents2 ul div.ccc li:nth-of-type(2):before{
+    content: "";
+    width: 90px;
+    height: 1px;
+    background-color: white;
+    position: absolute;
+    top: 320px;
+    left:50px;
+}
+
+.contents2 .con2{
+    position: relative;
+    float: left;
+    margin-left: 270px;
+}
+.contents2 .con2 li{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.contents3 {
+    position: relative;
+    z-index: 0;
+}
+.contents3 .first{
+    position: relative;
+    float: left;
+    z-index: 1;
+}
+.contents3 .first li{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.contents3 .first li a{}
+.contents3 .first li a img{}
+
+.contents3 .second{
+    float: right;
+    margin: 70px 0px 0 0;
+    position: relative;
+    z-index: 2;
+}
+.contents3 .second li{
+    float: left;
+    margin-right: 50px;
+}
+.contents3 .second li:first-child:hover img{
+    opacity: 0;
+}
+
+.contents3 .second li:last-child{
+    margin-right: 0;
+}
+.contents3 .second li a{}
+
+.contents3 .second li a img{
+    position: relative;
+    z-index: 10;
+    transition: all 0.3s;
+}
+.contents3 .second li a img:hover:img{}
+.contents3 .second li a img:hover{}
+.contents3 .second li span{
+    width: 271px;
+    height: 100px;
+    background-color: #907945;
+    display: block;
+    margin-top: 30px;
+    font-size: 50px;
+    text-align: center;
+    line-height: 100px;
+    font-family: 'BookkMyungjo-Bd';
+}
+.second .w{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 9;
+}
+.second .w li{}
+.second .w li a{}
+.second .w li a img{}
+
+.contents4{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 0px 0 0px;
+}
+.contents4 article{
+    position: relative;
+}
+.contents4 article:hover span{
+    opacity: 1;
+}
+.contents4 article img{
+    position: relative;
+}
+
+
+.contents4 article span{
+    display: block;
+    font-style: normal;
+    width: 320px;
+    height: 135px;
+    background-color: #907945;
+    font-size: 24px;
+    color: white;
+    line-height: 1.6;
+    padding-top: 30px;
+    position: absolute;
+    top: -130px;
+    left: 0;
+    transition: all 0.3s;
+    opacity: 0;
+    position: relative;
+    cursor: pointer;
+    font-family: 'BookkMyungjo-Bd';
+
+}
+.contents4 article span img{
+    position: absolute;
+    top: 50px;
+    right: 30px;
+}
+.contents4 article em{
+    font-style: normal;
+    color: white;
+    width: 70px;
+    height: 70px;
+    background-color: black;
+    font-size: 30px;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    text-align: center;
+    line-height: 70px;
+}
+.footer {}
+.footer .f_menu{
+    width: 1579px;
+    height: 200px;
+    float: left;
+}
+.footer .f_menu ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer .f_menu ul li{
+    color: white;
+    line-height: 200px;
+    font-size: 25px;
+    margin-right: 40px;
+    position: relative;
+}
+.footer .f_menu ul li::after{
+    content: "";
+    width: 1px;
+    height: 30px;
+    background-color: white;
+    position: absolute;
+    top: 85px;
+    right: -15px;
+}
+.footer .f_menu ul li:last-child:after{
+    width: 0;
+}
+.footer .f_fam{
+    width: 341px;
+    height: 200px;
+    float: right;
+    text-align: center;
+    line-height: 200px;
+}
+.footer .f_fam .sele{
+    width: 200px;
+    height: 50px;
+    outline: none;
+}
